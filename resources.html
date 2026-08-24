@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Learning Resources — LearnWithSule</title>
+    <meta name="description" content="Download free educational PDFs, programming cheatsheets, video tutorials, coding practice files, and links to free digital tools at LearnWithSule.">
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Free Learning Resources — LearnWithSule">
+    <meta property="og:description" content="Free PDFs, video courses, cheatsheets, and coding exercises.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://learnwithsule.com/resources.html">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Glowing background blobs -->
+    <div class="glowing-blob blob-1"></div>
+    <div class="glowing-blob blob-2"></div>
+    <div class="glowing-blob blob-3"></div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                LearnWithSule<span>.</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="coding.html" class="nav-link">Coding</a></li>
+                    <li><a href="ai.html" class="nav-link">AI & Technology</a></li>
+                    <li><a href="skills.html" class="nav-link">Skills</a></li>
+                    <li><a href="resources.html" class="nav-link active">Resources</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="login.html" class="nav-link" id="nav-auth-btn">Login</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" aria-label="Toggle Dark Mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2"></path>
+                        <path d="M12 20v2"></path>
+                        <path d="M4.93 4.93l1.41 1.41"></path>
+                        <path d="M17.66 17.66l1.41 1.41"></path>
+                        <path d="M2 12h2"></path>
+                        <path d="M20 12h2"></path>
+                        <path d="M6.34 17.66l-1.41 1.41"></path>
+                        <path d="M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-nav-toggle" aria-label="Open Navigation Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container section-padding">
+        <!-- Page Header -->
+        <div class="section-header" style="margin-bottom: 32px;">
+            <div>
+                <h1 class="section-title">Free Learning <span class="text-gradient">Resources</span></h1>
+                <p class="section-desc">Downloadable PDFs, reference sheets, video guides, coding drills, and links to free tools.</p>
+            </div>
+        </div>
+
+        <!-- Search and Filters Wrapper -->
+        <div class="controls-wrapper">
+            <div class="filter-tags">
+                <button class="filter-tag active" data-filter="all">All Resources</button>
+                <button class="filter-tag" data-filter="PDF">PDFs & Cheatsheets</button>
+                <button class="filter-tag" data-filter="Video">Videos</button>
+                <button class="filter-tag" data-filter="Tool">Free Tools</button>
+                <button class="filter-tag" data-filter="Exercise">Exercises</button>
+                <button class="filter-tag" data-filter="Article">Articles & Tutorials</button>
+            </div>
+            
+            <div class="search-bar-container">
+                <svg class="search-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.3-4.3"></path>
+                </svg>
+                <input type="text" class="search-input" placeholder="Search resources...">
+            </div>
+        </div>
+
+        <!-- Grid Results Empty State -->
+        <div id="no-results-message" style="display: none; text-align: center; padding: 40px 0; color: var(--text-secondary); font-weight: 500;">
+            No resources found matching your query.
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="card-grid">
+            <!-- HTML & CSS Cheatsheet -->
+            <article class="card" data-category="PDF">
+                <span class="card-category">PDF Cheatsheet</span>
+                <div class="card-body" style="padding-top: 40px;">
+                    <h2 class="card-title">HTML5 & CSS3 Reference Guide</h2>
+                    <p class="card-text">A handy, single-page PDF containing structural tags, styling properties, flexbox values, and grid shortcuts for rapid development.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">PDF (1.2 MB)</span>
+                        <a href="#" class="btn btn-primary btn-sm" download>Download PDF</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Interactive Exercises -->
+            <article class="card" data-category="Exercise">
+                <span class="card-category">Coding Exercise</span>
+                <div class="card-body" style="padding-top: 40px;">
+                    <h2 class="card-title">HTML Form Building Practice</h2>
+                    <p class="card-text">Step-by-step instructions and testing tests to build a complete sign-up form using HTML validation rules and structural layouts.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">Practice Drill</span>
+                        <a href="lesson-template.html#practice" class="btn btn-primary btn-sm">Start Exercise</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Git Video Course -->
+            <article class="card" data-category="Video">
+                <span class="card-category">Video Course</span>
+                <div class="card-body" style="padding-top: 40px;">
+                    <h2 class="card-title">Git & GitHub Crash Course</h2>
+                    <p class="card-text">Learn how to track code changes, revert commits, create branches, resolve merge conflicts, and collaborate on GitHub via simple shell commands.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">35 min video</span>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Watch Video</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Free Web Dev Tools -->
+            <article class="card" data-category="Tool">
+                <span class="card-category">Free Tool</span>
+                <div class="card-body" style="padding-top: 40px;">
+                    <h2 class="card-title">VS Code & Extension Suite</h2>
+                    <p class="card-text">Learn how to download and configure Visual Studio Code with vital plugins like Live Server, Prettier code formatter, and GitLens.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">Setup Guide</span>
+                        <a href="https://code.visualstudio.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Get VS Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Prompting PDF Cards -->
+            <article class="card" data-category="PDF">
+                <span class="card-category">PDF Guide</span>
+                <div class="card-body" style="padding-top: 40px;">
+                    <h2 class="card-title">AI Prompting Formula Sheet</h2>
+                    <p class="card-text">Unlock perfect responses. Get structures for Context, Persona, Instruction, Constraints, and Output format to use in daily prompts.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">PDF (850 KB)</span>
+                        <a href="#" class="btn btn-primary btn-sm" download>Download PDF</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Complete Python Basics Guide -->
+            <article class="card" data-category="Article">
+                <span class="card-category">Tutorial Article</span>
+                <div class="card-body" style="padding-top: 40px;">
+                    <h2 class="card-title">Ultimate Python Cheatsheet</h2>
+                    <p class="card-text">An in-depth article tracking variables, operators, arrays, functions, file actions, and error handling syntax definitions.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">15 min read</span>
+                        <a href="lesson-template.html" class="btn btn-primary btn-sm">Read Article</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="footer-logo">LearnWithSule<span>.</span></a>
+                <p style="margin-top: 15px; line-height: 1.7; font-size: 0.95rem;">Providing high-quality, open-source programming, artificial intelligence, and digital safety guides for anyone wishing to build their future.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Learning Paths</h4>
+                <ul class="footer-links">
+                    <li><a href="coding.html">Coding Courses</a></li>
+                    <li><a href="ai.html">AI & Technology</a></li>
+                    <li><a href="skills.html">Digital Skills</a></li>
+                    <li><a href="resources.html">Free Resources</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="about.html#contact">Contact Support</a></li>
+                    <li><a href="sitemap.xml">XML Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 LearnWithSule. All rights reserved. Made for free education.</p>
+            <p style="opacity: 0.7;">"Learn. Build. Grow. — For Free."</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

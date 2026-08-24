@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnWithSule — Learn Coding, AI & Digital Skills for Free</title>
+    <meta name="description" content="Completely free, high-quality learning resources for anyone interested in Coding, Artificial Intelligence, Technology, and Digital Skills. Learn. Build. Grow.">
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="LearnWithSule — Learn Coding, AI & Digital Skills for Free">
+    <meta property="og:description" content="Get access to free lessons in coding, prompt engineering, computer basics, productivity tools, and useful digital skills.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://learnwithsule.com/index.html">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Glowing background blobs -->
+    <div class="glowing-blob blob-1"></div>
+    <div class="glowing-blob blob-2"></div>
+    <div class="glowing-blob blob-3"></div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                LearnWithSule<span>.</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="coding.html" class="nav-link">Coding</a></li>
+                    <li><a href="ai.html" class="nav-link">AI & Technology</a></li>
+                    <li><a href="skills.html" class="nav-link">Skills</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="login.html" class="nav-link" id="nav-auth-btn">Login</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" aria-label="Toggle Dark Mode">
+                    <!-- Sun Icon (visible in dark mode) -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2"></path>
+                        <path d="M12 20v2"></path>
+                        <path d="M4.93 4.93l1.41 1.41"></path>
+                        <path d="M17.66 17.66l1.41 1.41"></path>
+                        <path d="M2 12h2"></path>
+                        <path d="M20 12h2"></path>
+                        <path d="M6.34 17.66l-1.41 1.41"></path>
+                        <path d="M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <!-- Moon Icon (visible in light mode) -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-nav-toggle" aria-label="Open Navigation Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content fade-in-up">
+                <span class="hero-badge">100% Free Educational Platform</span>
+                <h1>Learn <span class="text-gradient">Coding, AI & Digital Skills</span> for Free</h1>
+                <p class="hero-subtitle">"Learn. Build. Grow. — For Free."</p>
+                <p style="max-width: 650px; margin: 0 auto 40px; color: var(--text-secondary); font-size: 1.15rem; line-height: 1.75;">
+                    Welcome to LearnWithSule! We provide completely free, high-quality, and beginner-friendly tutorials, exercises, and guides on software development, AI prompts, computer basics, and digital productivity.
+                </p>
+                <div class="hero-buttons">
+                    <a href="coding.html" class="btn btn-primary">Start Learning</a>
+                    <a href="about.html" class="btn btn-secondary">Our Mission</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Bar Section -->
+        <section style="padding-bottom: 40px; position: relative; z-index: 10;">
+            <div class="container">
+                <div class="controls-wrapper" style="margin-bottom: 0;">
+                    <div style="flex: 1; max-width: 450px;">
+                        <h3 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 6px; letter-spacing: -0.02em;">What do you want to learn today?</h3>
+                        <p style="font-size: 0.95rem; color: var(--text-secondary);">Search across all available learning paths.</p>
+                    </div>
+                    <div class="search-bar-container">
+                        <svg class="search-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.3-4.3"></path>
+                        </svg>
+                        <input type="text" class="search-input" placeholder="Search lessons (e.g. HTML, CSS, AI tools)...">
+                    </div>
+                </div>
+                <div id="no-results-message" style="display: none; text-align: center; padding: 40px 0; color: var(--text-secondary); font-weight: 500;">
+                    No lessons found matching your search. Try searching for "HTML", "CSS", "AI" or "Python".
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Categories -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2 class="section-title">Explore Learning Paths</h2>
+                        <p class="section-desc">Pick a topic and start building your skills step-by-step.</p>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+                    <!-- Coding Card -->
+                    <article class="card" data-category="Coding">
+                        <div class="card-image" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);">
+                            <!-- Premium Code Icon illustration -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#coding-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <defs>
+                                    <linearGradient id="coding-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#6366f1"/>
+                                        <stop offset="100%" stop-color="#8b5cf6"/>
+                                    </linearGradient>
+                                </defs>
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Coding & Web Dev</h3>
+                            <p class="card-text">Learn HTML, CSS, JavaScript, and Python. Build real-world websites, apps, and coding portfolios.</p>
+                            <div class="card-footer">
+                                <span class="card-meta">6 Topics</span>
+                                <a href="coding.html" class="btn btn-secondary btn-sm">Explore Coding</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- AI Card -->
+                    <article class="card" data-category="AI">
+                        <div class="card-image" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(6, 182, 212, 0.1) 100%);">
+                            <!-- Premium Brain Icon illustration -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#ai-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <defs>
+                                    <linearGradient id="ai-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#10b981"/>
+                                        <stop offset="100%" stop-color="#06b6d4"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path>
+                                <path d="M12 6v12"></path>
+                                <path d="M8 10h8"></path>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">AI & Technology</h3>
+                            <p class="card-text">Explore Artificial Intelligence, learn how to write prompts, use tools, and leverage tech for productivity.</p>
+                            <div class="card-footer">
+                                <span class="card-meta">6 Guides</span>
+                                <a href="ai.html" class="btn btn-secondary btn-sm">Explore AI</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Digital Skills Card -->
+                    <article class="card" data-category="Skills">
+                        <div class="card-image" style="background: linear-gradient(135deg, rgba(236, 72, 153, 0.1) 0%, rgba(217, 70, 239, 0.1) 100%);">
+                            <!-- Premium Settings Icon illustration -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#skills-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <defs>
+                                    <linearGradient id="skills-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#ec4899"/>
+                                        <stop offset="100%" stop-color="#d946ef"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Digital Skills</h3>
+                            <p class="card-text">Master computer fundamentals, internet safety, digital productivity tools, and online navigation.</p>
+                            <div class="card-footer">
+                                <span class="card-meta">6 Guides</span>
+                                <a href="skills.html" class="btn btn-secondary btn-sm">Explore Skills</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular / Latest Lessons Section -->
+        <section class="section-padding" style="background-color: rgba(15, 23, 42, 0.02); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2 class="section-title">Popular Lessons</h2>
+                        <p class="section-desc">Our highly-recommended starting points for absolute beginners.</p>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+                    <!-- Lesson 1 -->
+                    <article class="card" data-category="Coding">
+                        <span class="card-category">HTML & CSS</span>
+                        <div class="card-body" style="padding-top: 40px;">
+                            <h3 class="card-title">Introduction to HTML5</h3>
+                            <p class="card-text">Learn how the backbone of every website works. Master structural elements, lists, links, and forms.</p>
+                            <div class="card-footer">
+                                <span class="card-meta">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                    15 min read
+                                </span>
+                                <a href="lesson-template.html" class="btn btn-primary btn-sm">Start Lesson</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Lesson 2 -->
+                    <article class="card" data-category="AI">
+                        <span class="card-category">AI Tools</span>
+                        <div class="card-body" style="padding-top: 40px;">
+                            <h3 class="card-title">Introduction to Prompt Engineering</h3>
+                            <p class="card-text">Unlock the power of large language models like ChatGPT. Learn techniques to write precise, effective prompts.</p>
+                            <div class="card-footer">
+                                <span class="card-meta">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                    20 min read
+                                </span>
+                                <a href="lesson-template.html" class="btn btn-primary btn-sm">Start Lesson</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Lesson 3 -->
+                    <article class="card" data-category="Skills">
+                        <span class="card-category">Digital Safety</span>
+                        <div class="card-body" style="padding-top: 40px;">
+                            <h3 class="card-title">Essential Digital Safety Guide</h3>
+                            <p class="card-text">Protect yourself online. Discover secure password practices, how to spot phishing, and safe browsing habits.</p>
+                            <div class="card-footer">
+                                <span class="card-meta">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                    10 min read
+                                </span>
+                                <a href="lesson-template.html" class="btn btn-primary btn-sm">Start Lesson</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call To Action -->
+        <section class="container">
+            <div class="cta-section">
+                <h2>Join Millions of Free Learners</h2>
+                <p>No subscriptions. No credit cards. No sign-ups required. Just high-quality, structured learning at your own pace.</p>
+                <a href="coding.html" class="btn btn-secondary">Browse All Courses</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="footer-logo">LearnWithSule<span>.</span></a>
+                <p style="margin-top: 15px; line-height: 1.7; font-size: 0.95rem;">Providing high-quality, open-source programming, artificial intelligence, and digital safety guides for anyone wishing to build their future.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Learning Paths</h4>
+                <ul class="footer-links">
+                    <li><a href="coding.html">Coding Courses</a></li>
+                    <li><a href="ai.html">AI & Technology</a></li>
+                    <li><a href="skills.html">Digital Skills</a></li>
+                    <li><a href="resources.html">Free Resources</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="about.html#contact">Contact Support</a></li>
+                    <li><a href="sitemap.xml">XML Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 LearnWithSule. All rights reserved. Made for free education.</p>
+            <p style="opacity: 0.7;">"Learn. Build. Grow. — For Free."</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

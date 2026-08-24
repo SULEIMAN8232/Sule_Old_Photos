@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Skills Tutorials — LearnWithSule</title>
+    <meta name="description" content="Master essential digital skills for free at LearnWithSule. Learn computer basics, secure internet habits, digital tools, productivity suites, and modern tech skills.">
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Digital Skills Tutorials — LearnWithSule">
+    <meta property="og:description" content="Free computer basics, internet safety guides, and online productivity tutorials.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://learnwithsule.com/skills.html">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Glowing background blobs -->
+    <div class="glowing-blob blob-1"></div>
+    <div class="glowing-blob blob-2"></div>
+    <div class="glowing-blob blob-3"></div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                LearnWithSule<span>.</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="coding.html" class="nav-link">Coding</a></li>
+                    <li><a href="ai.html" class="nav-link">AI & Technology</a></li>
+                    <li><a href="skills.html" class="nav-link active">Skills</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="login.html" class="nav-link" id="nav-auth-btn">Login</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" aria-label="Toggle Dark Mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2"></path>
+                        <path d="M12 20v2"></path>
+                        <path d="M4.93 4.93l1.41 1.41"></path>
+                        <path d="M17.66 17.66l1.41 1.41"></path>
+                        <path d="M2 12h2"></path>
+                        <path d="M20 12h2"></path>
+                        <path d="M6.34 17.66l-1.41 1.41"></path>
+                        <path d="M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-nav-toggle" aria-label="Open Navigation Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container section-padding">
+        <!-- Page Header -->
+        <div class="section-header" style="margin-bottom: 32px;">
+            <div>
+                <h1 class="section-title">Digital Skills & <span class="text-gradient">Computer Literacy</span></h1>
+                <p class="section-desc">Practical skills for the modern workplace. Master systems, safety protocols, and productivity suites.</p>
+            </div>
+        </div>
+
+        <!-- Search and Filters Wrapper -->
+        <div class="controls-wrapper">
+            <div class="filter-tags">
+                <button class="filter-tag active" data-filter="all">All Topics</button>
+                <button class="filter-tag" data-filter="Basics">Computer Basics</button>
+                <button class="filter-tag" data-filter="Internet">Internet Skills</button>
+                <button class="filter-tag" data-filter="Tools">Useful Tools</button>
+                <button class="filter-tag" data-filter="Productivity">Online Productivity</button>
+                <button class="filter-tag" data-filter="Safety">Digital Safety</button>
+                <button class="filter-tag" data-filter="Modern">Modern Skills</button>
+            </div>
+            
+            <div class="search-bar-container">
+                <svg class="search-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.3-4.3"></path>
+                </svg>
+                <input type="text" class="search-input" placeholder="Search digital skills...">
+            </div>
+        </div>
+
+        <!-- Grid Results Empty State -->
+        <div id="no-results-message" style="display: none; text-align: center; padding: 40px 0; color: var(--text-secondary); font-weight: 500;">
+            No tutorials found matching your query.
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="card-grid">
+            <!-- Computer Basics -->
+            <article class="card" data-category="Basics">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, rgba(59, 130, 246, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#comp-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <defs>
+                            <linearGradient id="comp-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#6366f1"/>
+                                <stop offset="100%" stop-color="#3b82f6"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">Computer Basics: How Computers Work</h2>
+                    <p class="card-text">Understand computer hardware, filesystems, operating systems (Windows/macOS/Linux), hardware ports, and fundamental command lines.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">10 min read</span>
+                        <a href="lesson-template.html" class="btn btn-primary btn-sm">Start Guide</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Internet Skills -->
+            <article class="card" data-category="Internet">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(6, 182, 212, 0.08) 0%, rgba(59, 130, 246, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#net-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <defs>
+                            <linearGradient id="net-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#06b6d4"/>
+                                <stop offset="100%" stop-color="#3b82f6"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">Essential Internet Navigation Skills</h2>
+                    <p class="card-text">Learn how web browsers handle requests, manage cache and cookies, run downloads safely, configure bookmarks, and leverage advanced search operators.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">8 min read</span>
+                        <a href="lesson-template.html" class="btn btn-primary btn-sm">Start Guide</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Useful Websites & Tools -->
+            <article class="card" data-category="Tools">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(20, 184, 166, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#tool-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <defs>
+                            <linearGradient id="tool-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#10b981"/>
+                                <stop offset="100%" stop-color="#14b8a6"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">Useful Modern Websites & Tools</h2>
+                    <p class="card-text">An index of completely free web utility tools for PDF editing, image compressing, file format converting, graphic designs, and digital diagrams.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">12 min read</span>
+                        <a href="lesson-template.html" class="btn btn-primary btn-sm">Start Guide</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Online Productivity -->
+            <article class="card" data-category="Productivity">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(236, 72, 153, 0.08) 0%, rgba(139, 92, 246, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#cal-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <defs>
+                            <linearGradient id="cal-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#ec4899"/>
+                                <stop offset="100%" stop-color="#8b5cf6"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">Online Productivity Tools</h2>
+                    <p class="card-text">Learn to collaborate remotely using cloud tools like Google Workspace (Docs, Sheets, Slides), Notion workspaces, cloud storages, and task boards.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">15 min read</span>
+                        <a href="lesson-template.html" class="btn btn-primary btn-sm">Start Guide</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Digital Safety -->
+            <article class="card" data-category="Safety">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(244, 63, 94, 0.08) 0%, rgba(225, 29, 72, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#safe-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <defs>
+                            <linearGradient id="safe-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#f43f5e"/>
+                                <stop offset="100%" stop-color="#e11d48"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">Essential Digital Safety Guide</h2>
+                    <p class="card-text">Keep your data secure. Master password managers, Multi-Factor Authentication (MFA), safe online transaction habits, and identifying internet scams.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">10 min read</span>
+                        <a href="lesson-template.html" class="btn btn-primary btn-sm">Start Guide</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Other Useful Modern Skills -->
+            <article class="card" data-category="Modern">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(245, 158, 11, 0.08) 0%, rgba(217, 119, 6, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#award-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <defs>
+                            <linearGradient id="award-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#f59e0b"/>
+                                <stop offset="100%" stop-color="#d97706"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="8" cy="8" r="4"></circle>
+                        <line x1="18" y1="18" x2="12" y2="12"></line>
+                        <polyline points="18 20 21 17 18 14 15 17 18 20"></polyline>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">Modern Skills: Fast Touch Typing</h2>
+                    <p class="card-text">Increase your typing speed and efficiency. Learn proper home-row finger placement, key movement, posture, and typing exercises to hit 60+ WPM.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">6 min read</span>
+                        <a href="lesson-template.html" class="btn btn-primary btn-sm">Start Guide</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="footer-logo">LearnWithSule<span>.</span></a>
+                <p style="margin-top: 15px; line-height: 1.7; font-size: 0.95rem;">Providing high-quality, open-source programming, artificial intelligence, and digital safety guides for anyone wishing to build their future.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Learning Paths</h4>
+                <ul class="footer-links">
+                    <li><a href="coding.html">Coding Courses</a></li>
+                    <li><a href="ai.html">AI & Technology</a></li>
+                    <li><a href="skills.html">Digital Skills</a></li>
+                    <li><a href="resources.html">Free Resources</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="about.html#contact">Contact Support</a></li>
+                    <li><a href="sitemap.xml">XML Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 LearnWithSule. All rights reserved. Made for free education.</p>
+            <p style="opacity: 0.7;">"Learn. Build. Grow. — For Free."</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

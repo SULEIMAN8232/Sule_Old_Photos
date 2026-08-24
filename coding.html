@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Courses — LearnWithSule</title>
+    <meta name="description" content="Learn web development, HTML, CSS, JavaScript, Python, and coding projects for free at LearnWithSule. Step-by-step programming tutorials for absolute beginners.">
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Coding Courses — LearnWithSule">
+    <meta property="og:description" content="Free tutorials on HTML, CSS, JS, Python and web development. No login required.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://learnwithsule.com/coding.html">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Glowing background blobs -->
+    <div class="glowing-blob blob-1"></div>
+    <div class="glowing-blob blob-2"></div>
+    <div class="glowing-blob blob-3"></div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                LearnWithSule<span>.</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="coding.html" class="nav-link active">Coding</a></li>
+                    <li><a href="ai.html" class="nav-link">AI & Technology</a></li>
+                    <li><a href="skills.html" class="nav-link">Skills</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="login.html" class="nav-link" id="nav-auth-btn">Login</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" aria-label="Toggle Dark Mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2"></path>
+                        <path d="M12 20v2"></path>
+                        <path d="M4.93 4.93l1.41 1.41"></path>
+                        <path d="M17.66 17.66l1.41 1.41"></path>
+                        <path d="M2 12h2"></path>
+                        <path d="M20 12h2"></path>
+                        <path d="M6.34 17.66l-1.41 1.41"></path>
+                        <path d="M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-nav-toggle" aria-label="Open Navigation Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container section-padding">
+        <!-- Page Header -->
+        <div class="section-header" style="margin-bottom: 32px;">
+            <div>
+                <h1 class="section-title">Coding & <span class="text-gradient">Web Development</span></h1>
+                <p class="section-desc">Acquire high-demand software engineering skills. 100% free courses.</p>
+            </div>
+        </div>
+
+        <!-- Search and Filters Wrapper -->
+        <div class="controls-wrapper">
+            <div class="filter-tags">
+                <button class="filter-tag active" data-filter="all">All Topics</button>
+                <button class="filter-tag" data-filter="HTML">HTML</button>
+                <button class="filter-tag" data-filter="CSS">CSS</button>
+                <button class="filter-tag" data-filter="JavaScript">JavaScript</button>
+                <button class="filter-tag" data-filter="Python">Python</button>
+                <button class="filter-tag" data-filter="WebDev">Web Dev</button>
+                <button class="filter-tag" data-filter="Projects">Projects</button>
+                <button class="filter-tag" data-filter="SQL">SQL</button>
+                <button class="filter-tag" data-filter="C">C</button>
+                <button class="filter-tag" data-filter="Cplus">C++</button>
+            </div>
+            
+            <div class="search-bar-container">
+                <svg class="search-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.3-4.3"></path>
+                </svg>
+                <input type="text" class="search-input" placeholder="Search coding courses...">
+            </div>
+        </div>
+
+        <!-- Grid Results Empty State -->
+        <div id="no-results-message" style="display: none; text-align: center; padding: 40px 0; color: var(--text-secondary); font-weight: 500;">
+            No courses found matching your query.
+        </div>
+
+        <!-- Course Cards Grid -->
+        <div class="card-grid">
+            <!-- HTML Course -->
+            <article class="card" data-category="HTML">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(239, 68, 68, 0.08) 0%, rgba(249, 115, 22 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="65" height="65" viewBox="0 0 24 24">
+                        <path fill="#e34f26" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">HTML5 Basics for Beginners</h2>
+                    <p class="card-text">Learn how to build structural layouts for websites. Understand paragraphs, lists, forms, semantic layouts, and tables from scratch.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">8 Lessons</span>
+                        <a href="lesson-template.html?courseId=html" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- CSS Course -->
+            <article class="card" data-category="CSS">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.08) 0%, rgba(147, 51, 234, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="65" height="65" viewBox="0 0 24 24">
+                        <path fill="#1572b6" d="M1.5 0h21l-1.91 21.63L12 24l-8.59-2.37L1.5 0Zm17.2 3.67H6.3L6.51 6.8h10.37l-.23 2.58H6.77l.25 2.76h9.76l-.42 4.46-4.78 1.33-4.78-1.33-.28-3.13h-2.5l.39 4.31 7.17 1.99 7.17-1.99.71-8.08H5.97l-.29-3.23h13.25l.29-3.23Z"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">CSS3 Styling & Layouts</h2>
+                    <p class="card-text">Design visual styles for web pages. Master the CSS Box Model, colors, Flexbox, Grid, custom animations, and mobile-responsive techniques.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">10 Lessons</span>
+                        <a href="lesson-template.html?courseId=css" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- JavaScript Course -->
+            <article class="card" data-category="JavaScript">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(234, 179, 8, 0.08) 0%, rgba(249, 115, 22, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="65" height="65" viewBox="0 0 24 24">
+                        <rect width="24" height="24" fill="#f7df1e" rx="3"/>
+                        <path fill="#000" d="M12.6 15.6c0 1.5-.7 2.3-2 2.3-.9 0-1.6-.4-2-.8l1-1.1c.3.3.6.5.9.5.3 0 .5-.1.5-.5V11.2h1.6v4.4zm5.5.9c0 1.1-.8 1.8-2 1.8-1.2 0-1.9-.5-2.3-1l1-1.1c.3.3.6.6 1 .6.3 0 .5-.1.5-.4 0-.3-.3-.4-.7-.6l-.7-.3c-1-.4-1.6-.9-1.6-1.9 0-1.1.8-1.7 1.9-1.7.9 0 1.5.3 1.8.7l-.9 1.1c-.2-.2-.5-.4-.8-.4-.3 0-.4.1-.4.3 0 .2.2.3.5.4l.7.3c1.2.4 1.8 1 1.8 2.1z"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">Modern JavaScript (ES6+)</h2>
+                    <p class="card-text">Add interactivity to websites. Understand variables, functions, conditional logic, DOM manipulation, APIs, and asynchronous programming.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">12 Lessons</span>
+                        <a href="lesson-template.html?courseId=javascript" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Python Course -->
+            <article class="card" data-category="Python">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(20, 184, 166, 0.08) 0%, rgba(59, 130, 246, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="65" height="65" viewBox="0 0 24 24">
+                        <path fill="#3776ab" d="M12 2A6 6 0 0 0 6 8v2h6v1h-8A4 4 0 0 0 0 15v4a4 4 0 0 0 4 4h2v-3a3 3 0 0 1 3-3h6a3 3 0 0 0 3-3V9a5 5 0 0 0-5-5h-1a2 2 0 0 1-2-2z"/>
+                        <path fill="#ffd343" d="M12 22A6 6 0 0 0 18 16v-2h-6v-1h8a4 4 0 0 0 4-4V5a4 4 0 0 0-4-4h-2v3a3 3 0 0 1-3 3h-6a3 3 0 0 0-3 3v5a5 5 0 0 0 5 5h1a2 2 0 0 1 2 2z"/>
+                        <circle cx="9" cy="5.5" r="0.75" fill="#fff"/>
+                        <circle cx="15" cy="18.5" r="0.75" fill="#fff"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">Python Programming Basics</h2>
+                    <p class="card-text">Learn the most beginner-friendly programming language. Master scripts, lists, loops, object-oriented concepts, and files processing.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">9 Lessons</span>
+                        <a href="lesson-template.html?courseId=python" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Web Dev Course -->
+            <article class="card" data-category="WebDev">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.08) 0%, rgba(236, 72, 153, 0.08) 100%);">
+                    <svg viewBox="-11.5 -10.23174 23 20.46348" width="60" height="60">
+                        <circle cx="0" cy="0" r="2.05" fill="#61dafb"/>
+                        <g stroke="#61dafb" stroke-width="1.2" fill="none">
+                            <ellipse rx="11" ry="4.2"/>
+                            <ellipse rx="11" ry="4.2" transform="rotate(60)"/>
+                            <ellipse rx="11" ry="4.2" transform="rotate(120)"/>
+                        </g>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">Full-Stack Web Development</h2>
+                    <p class="card-text">Connect frontend designs with backend logic. Explore servers, simple databases, Git version control, and web hosting deployments.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">14 Lessons</span>
+                        <a href="lesson-template.html?courseId=webdev" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Projects Course -->
+            <article class="card" data-category="Projects">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(249, 115, 22, 0.08) 0%, rgba(234, 88, 12, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24">
+                        <path fill="#f05032" d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.342-.4-1.921l-2.736-2.736c-.215.064-1.425.064-2.074 0l-2.739 2.739c.277.579.139 1.38-.4 1.921-.72.719-1.881.719-2.6 0-.719-.72-.719-1.884 0-2.604.513-.513 1.255-.658 1.9-.435l2.658-2.66c-.22-.642-.078-1.385.438-1.9.516-.516 1.259-.656 1.904-.441l2.76-2.76L5.345 5.517C5.344 5.518 5.343 5.518 5.343 5.518c-3.13 3.13-3.13 8.204 0 11.334 3.13 3.13 8.204 3.13 11.334 0 3.13-3.13 3.13-8.204 0-11.334-.001 0-.001 0 0 0z"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">Beginner Coding Projects</h2>
+                    <p class="card-text">Put your syntax learning to the test. Build a calculator, landing pages, interactive quizzes, search engines, and simple command-line tools.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">6 Projects</span>
+                        <a href="lesson-template.html?courseId=projects" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- SQL Course -->
+            <article class="card" data-category="SQL">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.08) 0%, rgba(16, 185, 129, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">SQL Database Basics</h2>
+                    <p class="card-text">Learn structured query language (SQL). Understand tables, write joins, select data, use aggregates, filter inputs, and design relational database schemas.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">8 Lessons</span>
+                        <a href="lesson-template.html?courseId=sql" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- C Course -->
+            <article class="card" data-category="C">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(0, 89, 156, 0.08) 0%, rgba(59, 130, 246, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="11" fill="#00599c"/>
+                        <path fill="#ffffff" d="M12.02 5.09c-3.8 0-6.88 3.1-6.88 6.91s3.08 6.91 6.88 6.91c2.19 0 4.14-1.03 5.4-2.65l-2.73-1.58c-.64.84-1.61 1.37-2.67 1.37-1.99 0-3.6-1.61-3.6-3.6s1.61-3.6 3.6-3.6c1.07 0 2.03.53 2.67 1.37l2.73-1.58c-1.26-1.62-3.21-2.65-5.4-2.65z"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">C Programming Foundations</h2>
+                    <p class="card-text">Master low-level programming concepts. Understand pointer operations, static and dynamic memory management (malloc/free), structs, and compilers.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">11 Lessons</span>
+                        <a href="lesson-template.html?courseId=c" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- C++ Course -->
+            <article class="card" data-category="Cplus">
+                <div class="card-image" style="background: linear-gradient(135deg, rgba(0, 89, 156, 0.08) 0%, rgba(99, 102, 241, 0.08) 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="11" fill="#00599c"/>
+                        <path fill="#ffffff" d="M9.8 6.2c-3.1 0-5.6 2.5-5.6 5.6s2.5 5.6 5.6 5.6c1.8 0 3.4-.8 4.4-2.1l-2.2-1.3c-.5.7-1.3 1.1-2.2 1.1-1.6 0-2.9-1.3-2.9-2.9s1.3-2.9 2.9-2.9c.9 0 1.7.4 2.2 1.1l2.2-1.3c-1-1.3-2.6-2.1-4.4-2.1z"/>
+                        <path fill="#ffffff" d="M15.5 10.5v1h-1v1h1v1h1v-1h1v-1h-1v-1zm4 0v1h-1v1h1v1h1v-1h1v-1h-1v-1z"/>
+                    </svg>
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">C++ Object-Oriented Logic</h2>
+                    <p class="card-text">Explore modern Object-Oriented Programming (OOP) in C++. Study inheritance, polymorphism, template classes, and STL containers from scratch.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">13 Lessons</span>
+                        <a href="lesson-template.html?courseId=cplus" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="footer-logo">LearnWithSule<span>.</span></a>
+                <p style="margin-top: 15px; line-height: 1.7; font-size: 0.95rem;">Providing high-quality, open-source programming, artificial intelligence, and digital safety guides for anyone wishing to build their future.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Learning Paths</h4>
+                <ul class="footer-links">
+                    <li><a href="coding.html">Coding Courses</a></li>
+                    <li><a href="ai.html">AI & Technology</a></li>
+                    <li><a href="skills.html">Digital Skills</a></li>
+                    <li><a href="resources.html">Free Resources</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="about.html#contact">Contact Support</a></li>
+                    <li><a href="sitemap.xml">XML Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 LearnWithSule. All rights reserved. Made for free education.</p>
+            <p style="opacity: 0.7;">"Learn. Build. Grow. — For Free."</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
